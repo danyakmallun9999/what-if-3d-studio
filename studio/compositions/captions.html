@@ -1,0 +1,134 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: visible;
+    }
+    #cap-wrap {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      top: 72%;
+      transform: translateY(-50%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: visible;
+      opacity: 0;
+    }
+    #cap-word {
+      display: inline-block;
+      font-family: "Nunito", sans-serif;
+      font-weight: 900;
+      font-size: 86px;
+      line-height: 1.08;
+      color: #ffffff;
+      -webkit-text-stroke: 14px #12121a;
+      paint-order: stroke fill;
+      filter: drop-shadow(3px 6px 6px rgba(0, 0, 0, 0.55));
+      white-space: nowrap;
+      letter-spacing: -0.01em;
+    }
+  </style>
+  <div
+    id="root"
+    data-composition-id="captions"
+    data-width="1080"
+    data-height="1920"
+    data-layout-allow-caption-zone
+    data-layout-allow-safe-zone
+  >
+    <div id="cap-wrap" data-layout-allow-caption-zone data-layout-allow-safe-zone>
+      <span id="cap-word"></span>
+    </div>
+  </div>
+  <script type="module">
+    const tl = gsap.timeline({ paused: true });
+    window.__timelines["captions"] = tl;
+
+    window.__hf = window.__hf || {};
+    window.__hf.buildReady = window.__hf.buildReady || {};
+
+    const wrapEl = document.getElementById("cap-wrap");
+    const wordEl = document.getElementById("cap-word");
+
+    let segs = [];
+    const baseSize = 86;
+    const maxWidth = 720;
+
+    function buildSegments(timing) {
+      const total = Number(timing.voice_end || 60) + 1.0;
+      const words = (timing.lines || []).flatMap((l) => l.words || []);
+      const out = [];
+      let t = 0.0;
+      for (let i = 0; i < words.length; i++) {
+        const w = words[i];
+        let txt = String(w.w || "").replace(/[^\w'%-]/g, "").replace(/^'+|'+$/g, "");
+        if (!txt) continue;
+        txt = txt[0].toUpperCase() + txt.slice(1);
+        const start = i === 0 ? 0.0 : Number(w.s);
+        const nxt = i + 1 < words.length ? Number(words[i + 1].s) : total;
+        const end = nxt - Number(w.e) < 0.45 ? nxt : Number(w.e) + 0.25;
+        if (start > t + 0.01) out.push({ txt: "", start: t, end: start });
+        out.push({ txt, start, end });
+        t = end;
+      }
+      if (t < total) out.push({ txt: "", start: t, end: total });
+      return out;
+    }
+
+    function renderCaptionAt(t) {
+      if (!segs.length) return;
+      let active = "";
+      for (let i = 0; i < segs.length; i++) {
+        const s = segs[i];
+        if (t >= s.start && t < s.end) {
+          active = s.txt;
+          break;
+        }
+      }
+      if (!active) {
+        wordEl.textContent = "";
+        wrapEl.style.opacity = "0";
+        return;
+      }
+      wordEl.textContent = active;
+      wrapEl.style.opacity = "1";
+      if (window.__hyperframes?.fitTextFontSize) {
+        const fit = window.__hyperframes.fitTextFontSize(active, {
+          fontFamily: "Nunito",
+          fontWeight: 900,
+          maxWidth,
+          baseFontSize: baseSize,
+          minFontSize: 42,
+        });
+        wordEl.style.fontSize = `${Math.min(baseSize, fit?.fontSize || baseSize)}px`;
+      }
+    }
+
+    window.__hf.buildReady["captions"] = (async () => {
+      const res = await fetch("story/timing.json");
+      if (!res.ok) throw new Error("Failed to load story/timing.json for captions");
+      const timing = await res.json();
+      segs = buildSegments(timing);
+      await document.fonts.ready;
+      renderCaptionAt(0);
+    })();
+
+    window.addEventListener("hf-seek", (e) => {
+      const t = e.detail?.time ?? 0;
+      const run = async () => {
+        await window.__hf.buildReady["captions"];
+        renderCaptionAt(t);
+      };
+      if (typeof e.detail?.waitUntil === "function") {
+        e.detail.waitUntil(run());
+      } else {
+        renderCaptionAt(t);
+      }
+    });
+  </script>
+</template>

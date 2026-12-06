@@ -1,0 +1,82 @@
+{
+  "title": "Bagaimana Lubang di Halaman Rumah Menjadi Kolam",
+  "lang": "id",
+  "provider": "gemini",
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "style": "Narator pria yang tenang, jelas, santai tapi cepat dan informatif dalam Bahasa Indonesia.",
+  "pause": 0.08,
+  "lines": [
+    {
+      "id": "open",
+      "text": "Kalau kamu menggali lubang di halaman rumah lalu mengisinya dengan selang, kamu sudah punya kolam."
+    },
+    {
+      "id": "leak",
+      "text": "Tapi keesokan paginya, airnya sudah meresap habis ke dalam tanah, dan lubangnya kering lagi."
+    },
+    {
+      "id": "liner",
+      "pause": 0.3,
+      "text": "Jadi kamu memasang lembaran karet di atas lapisan pasir, supaya batu tidak menusuknya. Ini disebut liner."
+    },
+    {
+      "id": "green",
+      "text": "Tapi seminggu terkena matahari, airnya berubah hijau karena alga memakan cahaya dan sisa daun yang membusuk di dasar."
+    },
+    {
+      "id": "plants",
+      "text": "Jadi kamu menanam teratai untuk meneduhkannya, dan tanaman air yang memakan nutrisi yang sama. Alga kelaparan, dan airnya kembali jernih."
+    },
+    {
+      "id": "mosq",
+      "text": "Tapi air yang tenang menjadi sarang nyamuk berkembang biak."
+    },
+    {
+      "id": "fish",
+      "text": "Jadi kamu memasukkan ikan, dan mereka memakan jentik sebelum sempat terbang."
+    },
+    {
+      "id": "air",
+      "text": "Tapi ikan-ikan itu menghabiskan oksigen di dalam air."
+    },
+    {
+      "id": "falls",
+      "text": "Jadi kamu memasang pompa yang mengangkat air ke air terjun kecil, dan setiap percikan mencampur udara kembali masuk."
+    },
+    {
+      "id": "poop",
+      "text": "Tapi ikan buang kotoran, dan limbahnya berubah menjadi amonia yang meracuni mereka."
+    },
+    {
+      "id": "filter",
+      "pause": 0.3,
+      "text": "Jadi pompa mendorong air melewati kotak berisi spons, tempat bakteri mengubah amonia menjadi nutrisi tanaman. Ini disebut biofilter."
+    },
+    {
+      "id": "winter",
+      "text": "Tapi saat musim dingin tiba, permukaan kolam membeku."
+    },
+    {
+      "id": "four",
+      "text": "Dan ikan tetap selamat, karena air paling berat pada suhu empat derajat. Air terdingin mengapung dan membeku, sementara bagian dasar tetap empat derajat sepanjang musim."
+    },
+    {
+      "id": "deep",
+      "text": "Itulah sebabnya setiap kolam butuh bagian yang dalam."
+    },
+    {
+      "id": "gas",
+      "pause": 0.3,
+      "text": "Tapi daun busuk menghasilkan gas yang terjebak di bawah es. Jadi pemanas apung kecil menjaga satu lubang tetap terbuka. Ini disebut pemanas anti-beku."
+    },
+    {
+      "id": "end",
+      "text": "Tambahkan batu di sekeliling tepinya. Selamat, kamu sudah membangun sebuah kolam."
+    },
+    {
+      "id": "cta",
+      "text": "Next, kita bikin apa lagi?"
+    }
+  ]
+}

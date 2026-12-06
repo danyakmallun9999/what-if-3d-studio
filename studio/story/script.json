@@ -1,0 +1,54 @@
+{
+  "title": "Bagaimana Lubang di Halaman Rumah Menjadi Bunker Anti-Banjir",
+  "lang": "id",
+  "provider": "gemini",
+  "tts_model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "style": "Narator pria yang tenang, jelas, santai tapi cepat dan informatif dalam Bahasa Indonesia.",
+  "pause": 0.08,
+  "lines": [
+    {
+      "id": "open",
+      "text": "Kalau kamu menggali lubang besar di halaman rumah lalu menaruh kasur di dalamnya, kamu punya kamar bawah tanah."
+    },
+    {
+      "id": "collapse",
+      "text": "Tapi saat hujan turun, dinding tanahnya langsung ambrol dan menimbun semuanya."
+    },
+    {
+      "id": "concrete",
+      "pause": 0.3,
+      "text": "Jadi kamu mengecor lantai dan dinding dari beton bertulang. Ini disebut struktur penahan."
+    },
+    {
+      "id": "leak",
+      "text": "Tapi air hujan di tanah tetap merembes menembus pori-pori beton, dan ruangannya jadi banjir."
+    },
+    {
+      "id": "waterproof",
+      "pause": 0.3,
+      "text": "Jadi kamu melapisi dinding luar dengan membran aspal hitam, lalu memasang papan drainase berlekuk agar air langsung turun."
+    },
+    {
+      "id": "buoyancy",
+      "text": "Tapi air tanah yang terkumpul di bawah lantai bisa mendorong seluruh ruangan ke atas, persis seperti perahu yang mengapung."
+    },
+    {
+      "id": "sump",
+      "pause": 0.3,
+      "text": "Jadi kamu mengelilingi pondasi dengan kerikil dan pipa berlubang menuju sumur pompa. Pompa celup otomatis membuangnya ke permukaan. Ini disebut sistem sump pump."
+    },
+    {
+      "id": "vent",
+      "text": "Tapi ruangan tertutup di bawah tanah cepat pengap tanpa udara segar. Jadi kamu memasang dua pipa ventilasi dan tangga turun beratap kedap."
+    },
+    {
+      "id": "end",
+      "text": "Tambahkan lantai kayu, lampu hangat, dan sofa. Selamat, kamu sudah membangun rumah bawah tanah anti-banjir."
+    },
+    {
+      "id": "cta",
+      "text": "Next, kita bikin apa lagi?"
+    }
+  ]
+}

@@ -1,0 +1,888 @@
+{
+ "voice_end": 58.39,
+ "engine": "gemini:gemini-3.8-flash-tts(single-take)+groq:whisper-large-v3-turbo",
+ "voice": "Charon",
+ "lang": "id",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Kalau kamu menggali lubang besar di halaman rumah lalu menaruh kasur di dalamnya, kamu punya kamar bawah tanah.",
+   "start": 0.05,
+   "end": 5.65,
+   "words": [
+    {
+     "w": "Kalau",
+     "s": 0.05,
+     "e": 0.19
+    },
+    {
+     "w": "kamu",
+     "s": 0.19,
+     "e": 0.45
+    },
+    {
+     "w": "menggali",
+     "s": 0.45,
+     "e": 0.79
+    },
+    {
+     "w": "lubang",
+     "s": 0.79,
+     "e": 1.05
+    },
+    {
+     "w": "besar",
+     "s": 1.05,
+     "e": 1.37
+    },
+    {
+     "w": "di",
+     "s": 1.37,
+     "e": 1.55
+    },
+    {
+     "w": "halaman",
+     "s": 1.55,
+     "e": 1.83
+    },
+    {
+     "w": "rumah",
+     "s": 1.83,
+     "e": 2.45
+    },
+    {
+     "w": "lalu",
+     "s": 2.45,
+     "e": 2.67
+    },
+    {
+     "w": "menaruh",
+     "s": 2.67,
+     "e": 2.95
+    },
+    {
+     "w": "kasur",
+     "s": 2.95,
+     "e": 3.39
+    },
+    {
+     "w": "di",
+     "s": 3.39,
+     "e": 3.57
+    },
+    {
+     "w": "dalamnya",
+     "s": 3.57,
+     "e": 4.31
+    },
+    {
+     "w": "kamu",
+     "s": 4.31,
+     "e": 4.47
+    },
+    {
+     "w": "punya",
+     "s": 4.47,
+     "e": 4.73
+    },
+    {
+     "w": "kamar",
+     "s": 4.73,
+     "e": 5.01
+    },
+    {
+     "w": "bawah",
+     "s": 5.01,
+     "e": 5.21
+    },
+    {
+     "w": "tanah",
+     "s": 5.21,
+     "e": 5.65
+    }
+   ],
+   "id": "open"
+  },
+  {
+   "i": 1,
+   "text": "Tapi saat hujan turun, dinding tanahnya langsung ambrol dan menimbun semuanya.",
+   "start": 6.15,
+   "end": 9.85,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 6.15,
+     "e": 6.35
+    },
+    {
+     "w": "saat",
+     "s": 6.35,
+     "e": 6.57
+    },
+    {
+     "w": "hujan",
+     "s": 6.57,
+     "e": 6.75
+    },
+    {
+     "w": "turun",
+     "s": 6.75,
+     "e": 7.45
+    },
+    {
+     "w": "dinding",
+     "s": 7.45,
+     "e": 7.71
+    },
+    {
+     "w": "tanahnya",
+     "s": 7.71,
+     "e": 8.09
+    },
+    {
+     "w": "langsung",
+     "s": 8.09,
+     "e": 8.33
+    },
+    {
+     "w": "ambrol",
+     "s": 8.33,
+     "e": 8.81
+    },
+    {
+     "w": "dan",
+     "s": 8.81,
+     "e": 9.01
+    },
+    {
+     "w": "menimbun",
+     "s": 9.01,
+     "e": 9.37
+    },
+    {
+     "w": "semuanya",
+     "s": 9.37,
+     "e": 9.85
+    }
+   ],
+   "id": "collapse"
+  },
+  {
+   "i": 2,
+   "text": "Jadi kamu mengecor lantai dan dinding dari beton bertulang. Ini disebut struktur penahan.",
+   "start": 10.47,
+   "end": 14.91,
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 10.47,
+     "e": 10.71
+    },
+    {
+     "w": "kamu",
+     "s": 10.71,
+     "e": 10.91
+    },
+    {
+     "w": "mengecor",
+     "s": 10.91,
+     "e": 11.25
+    },
+    {
+     "w": "lantai",
+     "s": 11.25,
+     "e": 11.59
+    },
+    {
+     "w": "dan",
+     "s": 11.59,
+     "e": 11.77
+    },
+    {
+     "w": "dinding",
+     "s": 11.77,
+     "e": 12.05
+    },
+    {
+     "w": "dari",
+     "s": 12.05,
+     "e": 12.27
+    },
+    {
+     "w": "beton",
+     "s": 12.27,
+     "e": 12.51
+    },
+    {
+     "w": "bertulang",
+     "s": 12.51,
+     "e": 13.09
+    },
+    {
+     "w": "Ini",
+     "s": 13.35,
+     "e": 13.57
+    },
+    {
+     "w": "disebut",
+     "s": 13.57,
+     "e": 13.97
+    },
+    {
+     "w": "struktur",
+     "s": 13.97,
+     "e": 14.41
+    },
+    {
+     "w": "penahan",
+     "s": 14.41,
+     "e": 14.91
+    }
+   ],
+   "id": "concrete"
+  },
+  {
+   "i": 3,
+   "text": "Tapi air hujan di tanah tetap merembes menembus pori-pori beton, dan ruangannya jadi banjir.",
+   "start": 15.53,
+   "end": 20.27,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 15.53,
+     "e": 15.77
+    },
+    {
+     "w": "air",
+     "s": 15.77,
+     "e": 15.95
+    },
+    {
+     "w": "hujan",
+     "s": 15.95,
+     "e": 16.21
+    },
+    {
+     "w": "di",
+     "s": 16.21,
+     "e": 16.35
+    },
+    {
+     "w": "tanah",
+     "s": 16.35,
+     "e": 16.59
+    },
+    {
+     "w": "tetap",
+     "s": 16.59,
+     "e": 16.85
+    },
+    {
+     "w": "merembes",
+     "s": 16.85,
+     "e": 17.23
+    },
+    {
+     "w": "menembus",
+     "s": 17.23,
+     "e": 17.59
+    },
+    {
+     "w": "pori-pori",
+     "s": 17.59,
+     "e": 18.03
+    },
+    {
+     "w": "beton",
+     "s": 18.03,
+     "e": 18.47
+    },
+    {
+     "w": "dan",
+     "s": 18.47,
+     "e": 18.85
+    },
+    {
+     "w": "ruangannya",
+     "s": 18.85,
+     "e": 19.29
+    },
+    {
+     "w": "jadi",
+     "s": 19.29,
+     "e": 19.49
+    },
+    {
+     "w": "banjir",
+     "s": 19.49,
+     "e": 20.27
+    }
+   ],
+   "id": "leak"
+  },
+  {
+   "i": 4,
+   "text": "Jadi kamu melapisi dinding luar dengan membran aspal hitam, lalu memasang papan drainase berlekuk agar air langsung turun.",
+   "start": 20.67,
+   "end": 26.59,
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 20.67,
+     "e": 20.93
+    },
+    {
+     "w": "kamu",
+     "s": 20.93,
+     "e": 21.19
+    },
+    {
+     "w": "melapisi",
+     "s": 21.19,
+     "e": 21.57
+    },
+    {
+     "w": "dinding",
+     "s": 21.57,
+     "e": 21.83
+    },
+    {
+     "w": "luar",
+     "s": 21.83,
+     "e": 22.05
+    },
+    {
+     "w": "dengan",
+     "s": 22.05,
+     "e": 22.27
+    },
+    {
+     "w": "membran",
+     "s": 22.27,
+     "e": 22.51
+    },
+    {
+     "w": "aspal",
+     "s": 22.51,
+     "e": 22.85
+    },
+    {
+     "w": "hitam",
+     "s": 22.85,
+     "e": 23.49
+    },
+    {
+     "w": "lalu",
+     "s": 23.49,
+     "e": 23.89
+    },
+    {
+     "w": "memasang",
+     "s": 23.89,
+     "e": 24.23
+    },
+    {
+     "w": "papan",
+     "s": 24.23,
+     "e": 24.51
+    },
+    {
+     "w": "drainase",
+     "s": 24.51,
+     "e": 24.97
+    },
+    {
+     "w": "berlekuk",
+     "s": 24.97,
+     "e": 25.43
+    },
+    {
+     "w": "agar",
+     "s": 25.43,
+     "e": 25.79
+    },
+    {
+     "w": "air",
+     "s": 25.79,
+     "e": 25.99
+    },
+    {
+     "w": "langsung",
+     "s": 25.99,
+     "e": 26.27
+    },
+    {
+     "w": "turun",
+     "s": 26.27,
+     "e": 26.59
+    }
+   ],
+   "id": "waterproof"
+  },
+  {
+   "i": 5,
+   "text": "Tapi air tanah yang terkumpul di bawah lantai bisa mendorong seluruh ruangan ke atas, persis seperti perahu yang mengapung.",
+   "start": 27.49,
+   "end": 33.09,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 27.49,
+     "e": 27.69
+    },
+    {
+     "w": "air",
+     "s": 27.69,
+     "e": 27.91
+    },
+    {
+     "w": "tanah",
+     "s": 27.91,
+     "e": 28.09
+    },
+    {
+     "w": "yang",
+     "s": 28.09,
+     "e": 28.27
+    },
+    {
+     "w": "terkumpul",
+     "s": 28.27,
+     "e": 28.61
+    },
+    {
+     "w": "di",
+     "s": 28.61,
+     "e": 28.77
+    },
+    {
+     "w": "bawah",
+     "s": 28.77,
+     "e": 28.91
+    },
+    {
+     "w": "lantai",
+     "s": 28.91,
+     "e": 29.33
+    },
+    {
+     "w": "bisa",
+     "s": 29.33,
+     "e": 29.69
+    },
+    {
+     "w": "mendorong",
+     "s": 29.69,
+     "e": 29.99
+    },
+    {
+     "w": "seluruh",
+     "s": 29.99,
+     "e": 30.35
+    },
+    {
+     "w": "ruangan",
+     "s": 30.35,
+     "e": 30.61
+    },
+    {
+     "w": "ke",
+     "s": 30.61,
+     "e": 30.83
+    },
+    {
+     "w": "atas",
+     "s": 30.83,
+     "e": 31.49
+    },
+    {
+     "w": "persis",
+     "s": 31.49,
+     "e": 31.81
+    },
+    {
+     "w": "seperti",
+     "s": 31.81,
+     "e": 32.15
+    },
+    {
+     "w": "perahu",
+     "s": 32.15,
+     "e": 32.43
+    },
+    {
+     "w": "yang",
+     "s": 32.43,
+     "e": 32.57
+    },
+    {
+     "w": "mengapung",
+     "s": 32.57,
+     "e": 33.09
+    }
+   ],
+   "id": "buoyancy"
+  },
+  {
+   "i": 6,
+   "text": "Jadi kamu mengelilingi pondasi dengan kerikil dan pipa berlubang menuju sumur pompa. Pompa celup otomatis membuangnya ke permukaan. Ini disebut sistem sump pump.",
+   "start": 33.57,
+   "end": 42.85,
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 33.57,
+     "e": 33.77
+    },
+    {
+     "w": "kamu",
+     "s": 33.77,
+     "e": 33.93
+    },
+    {
+     "w": "mengelilingi",
+     "s": 33.93,
+     "e": 34.43
+    },
+    {
+     "w": "pondasi",
+     "s": 34.43,
+     "e": 34.79
+    },
+    {
+     "w": "dengan",
+     "s": 34.79,
+     "e": 34.97
+    },
+    {
+     "w": "kerikil",
+     "s": 34.97,
+     "e": 35.45
+    },
+    {
+     "w": "dan",
+     "s": 35.45,
+     "e": 35.63
+    },
+    {
+     "w": "pipa",
+     "s": 35.63,
+     "e": 35.87
+    },
+    {
+     "w": "berlubang",
+     "s": 35.87,
+     "e": 36.33
+    },
+    {
+     "w": "menuju",
+     "s": 36.33,
+     "e": 36.61
+    },
+    {
+     "w": "sumur",
+     "s": 36.61,
+     "e": 36.85
+    },
+    {
+     "w": "pompa",
+     "s": 36.85,
+     "e": 37.35
+    },
+    {
+     "w": "Pompa",
+     "s": 37.99,
+     "e": 38.25
+    },
+    {
+     "w": "celup",
+     "s": 38.25,
+     "e": 38.41
+    },
+    {
+     "w": "otomatis",
+     "s": 38.41,
+     "e": 38.97
+    },
+    {
+     "w": "membuangnya",
+     "s": 38.97,
+     "e": 39.39
+    },
+    {
+     "w": "ke",
+     "s": 39.39,
+     "e": 39.51
+    },
+    {
+     "w": "permukaan",
+     "s": 39.51,
+     "e": 40.03
+    },
+    {
+     "w": "Ini",
+     "s": 40.49,
+     "e": 40.73
+    },
+    {
+     "w": "disebut",
+     "s": 40.73,
+     "e": 41.09
+    },
+    {
+     "w": "sistem",
+     "s": 41.09,
+     "e": 41.41
+    },
+    {
+     "w": "sump",
+     "s": 41.41,
+     "e": 42.075
+    },
+    {
+     "w": "pump",
+     "s": 42.075,
+     "e": 42.85
+    }
+   ],
+   "id": "sump"
+  },
+  {
+   "i": 7,
+   "text": "Tapi ruangan tertutup di bawah tanah cepat pengap tanpa udara segar. Jadi kamu memasang dua pipa ventilasi dan tangga turun beratap kedap.",
+   "start": 42.85,
+   "end": 49.63,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 42.85,
+     "e": 43.07
+    },
+    {
+     "w": "ruangan",
+     "s": 43.07,
+     "e": 43.35
+    },
+    {
+     "w": "tertutup",
+     "s": 43.35,
+     "e": 43.69
+    },
+    {
+     "w": "di",
+     "s": 43.69,
+     "e": 43.83
+    },
+    {
+     "w": "bawah",
+     "s": 43.83,
+     "e": 43.97
+    },
+    {
+     "w": "tanah",
+     "s": 43.97,
+     "e": 44.27
+    },
+    {
+     "w": "cepat",
+     "s": 44.27,
+     "e": 44.55
+    },
+    {
+     "w": "pengap",
+     "s": 44.55,
+     "e": 44.85
+    },
+    {
+     "w": "tanpa",
+     "s": 44.85,
+     "e": 45.17
+    },
+    {
+     "w": "udara",
+     "s": 45.17,
+     "e": 45.43
+    },
+    {
+     "w": "segar",
+     "s": 45.43,
+     "e": 45.87
+    },
+    {
+     "w": "Jadi",
+     "s": 46.25,
+     "e": 46.47
+    },
+    {
+     "w": "kamu",
+     "s": 46.47,
+     "e": 46.69
+    },
+    {
+     "w": "memasang",
+     "s": 46.69,
+     "e": 47.09
+    },
+    {
+     "w": "dua",
+     "s": 47.09,
+     "e": 47.31
+    },
+    {
+     "w": "pipa",
+     "s": 47.31,
+     "e": 47.53
+    },
+    {
+     "w": "ventilasi",
+     "s": 47.53,
+     "e": 48.11
+    },
+    {
+     "w": "dan",
+     "s": 48.11,
+     "e": 48.39
+    },
+    {
+     "w": "tangga",
+     "s": 48.39,
+     "e": 48.63
+    },
+    {
+     "w": "turun",
+     "s": 48.63,
+     "e": 48.89
+    },
+    {
+     "w": "beratap",
+     "s": 48.89,
+     "e": 49.31
+    },
+    {
+     "w": "kedap",
+     "s": 49.31,
+     "e": 49.63
+    }
+   ],
+   "id": "vent"
+  },
+  {
+   "i": 8,
+   "text": "Tambahkan lantai kayu, lampu hangat, dan sofa. Selamat, kamu sudah membangun rumah bawah tanah anti-banjir.",
+   "start": 50.17,
+   "end": 56.79,
+   "words": [
+    {
+     "w": "Tambahkan",
+     "s": 50.17,
+     "e": 50.59
+    },
+    {
+     "w": "lantai",
+     "s": 50.59,
+     "e": 50.77
+    },
+    {
+     "w": "kayu",
+     "s": 50.77,
+     "e": 51.43
+    },
+    {
+     "w": "lampu",
+     "s": 51.43,
+     "e": 51.71
+    },
+    {
+     "w": "hangat",
+     "s": 51.71,
+     "e": 52.21
+    },
+    {
+     "w": "dan",
+     "s": 52.21,
+     "e": 52.31
+    },
+    {
+     "w": "sofa",
+     "s": 52.31,
+     "e": 52.63
+    },
+    {
+     "w": "Selamat",
+     "s": 53.11,
+     "e": 53.79
+    },
+    {
+     "w": "kamu",
+     "s": 53.79,
+     "e": 53.95
+    },
+    {
+     "w": "sudah",
+     "s": 53.95,
+     "e": 54.13
+    },
+    {
+     "w": "membangun",
+     "s": 54.13,
+     "e": 54.51
+    },
+    {
+     "w": "rumah",
+     "s": 54.51,
+     "e": 54.75
+    },
+    {
+     "w": "bawah",
+     "s": 54.75,
+     "e": 54.99
+    },
+    {
+     "w": "tanah",
+     "s": 54.99,
+     "e": 55.21
+    },
+    {
+     "w": "anti-banjir",
+     "s": 55.21,
+     "e": 56.79
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "i": 9,
+   "text": "Next, kita bikin apa lagi?",
+   "start": 56.79,
+   "end": 58.29,
+   "words": [
+    {
+     "w": "Next",
+     "s": 56.79,
+     "e": 57.27
+    },
+    {
+     "w": "kita",
+     "s": 57.27,
+     "e": 57.63
+    },
+    {
+     "w": "bikin",
+     "s": 57.63,
+     "e": 57.83
+    },
+    {
+     "w": "apa",
+     "s": 57.83,
+     "e": 58.01
+    },
+    {
+     "w": "lagi",
+     "s": 58.01,
+     "e": 58.29
+    }
+   ],
+   "id": "cta"
+  }
+ ]
+}

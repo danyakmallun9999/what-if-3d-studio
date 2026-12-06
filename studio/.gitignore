@@ -1,0 +1,7 @@
+.env
+node_modules/
+.hyperframes/
+*.mp4
+story/vo/
+story/narration.wav
+assets/audio/mix.wav

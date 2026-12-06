@@ -1,0 +1,183 @@
+[
+ {
+  "type": "dig",
+  "at": 0,
+  "vol": 0.55
+ },
+ {
+  "type": "dig",
+  "at": 0.35,
+  "vol": 0.55
+ },
+ {
+  "type": "dig",
+  "at": 0.7,
+  "vol": 0.55
+ },
+ {
+  "type": "dig",
+  "at": 1.05,
+  "vol": 0.55
+ },
+ {
+  "type": "dig",
+  "at": 1.4,
+  "vol": 0.55
+ },
+ {
+  "type": "dig",
+  "at": 1.75,
+  "vol": 0.55
+ },
+ {
+  "type": "dig",
+  "at": 2.1,
+  "vol": 0.55
+ },
+ {
+  "type": "thud",
+  "at": 3.235,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 3.365,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 11.4,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 11.85,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 11.95,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 12.05,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 12.35,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 12.4,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 24.43,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 24.53,
+  "vol": 0.5
+ },
+ {
+  "type": "dig",
+  "at": 33.57,
+  "vol": 0.55
+ },
+ {
+  "type": "dig",
+  "at": 33.92,
+  "vol": 0.55
+ },
+ {
+  "type": "thud",
+  "at": 36.76,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 36.76,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 36.76,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 36.76,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 36.76,
+  "vol": 0.5
+ },
+ {
+  "type": "hum",
+  "at": 36.85,
+  "vol": 0.25,
+  "dur": 3
+ },
+ {
+  "type": "thud",
+  "at": 37.1,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 48.884,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 48.914,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 48.944,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 48.974,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 49.004,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 49.034,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 49.064,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 49.094,
+  "vol": 0.5
+ },
+ {
+  "type": "thud",
+  "at": 49.124,
+  "vol": 0.5
+ },
+ {
+  "type": "chime",
+  "at": 53.11,
+  "vol": 0.38
+ }
+]

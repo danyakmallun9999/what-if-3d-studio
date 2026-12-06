@@ -1,0 +1,1356 @@
+{
+ "voice_end": 94.47,
+ "engine": "gemini:gemini-3.8-flash-tts(single-take)+groq:whisper-large-v3-turbo",
+ "voice": "Charon",
+ "lang": "id",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Kalau kamu menggali lubang di halaman rumah lalu mengisinya dengan selang, kamu sudah punya kolam.",
+   "start": 0.05,
+   "end": 4.63,
+   "words": [
+    {
+     "w": "Kalau",
+     "s": 0.05,
+     "e": 0.17
+    },
+    {
+     "w": "kamu",
+     "s": 0.17,
+     "e": 0.35
+    },
+    {
+     "w": "menggali",
+     "s": 0.35,
+     "e": 0.65
+    },
+    {
+     "w": "lubang",
+     "s": 0.65,
+     "e": 0.97
+    },
+    {
+     "w": "di",
+     "s": 0.97,
+     "e": 1.13
+    },
+    {
+     "w": "halaman",
+     "s": 1.13,
+     "e": 1.33
+    },
+    {
+     "w": "rumah",
+     "s": 1.33,
+     "e": 1.91
+    },
+    {
+     "w": "lalu",
+     "s": 1.91,
+     "e": 2.05
+    },
+    {
+     "w": "mengisinya",
+     "s": 2.05,
+     "e": 2.41
+    },
+    {
+     "w": "dengan",
+     "s": 2.41,
+     "e": 2.61
+    },
+    {
+     "w": "selang",
+     "s": 2.61,
+     "e": 3.37
+    },
+    {
+     "w": "kamu",
+     "s": 3.37,
+     "e": 3.59
+    },
+    {
+     "w": "sudah",
+     "s": 3.59,
+     "e": 3.77
+    },
+    {
+     "w": "punya",
+     "s": 3.77,
+     "e": 3.99
+    },
+    {
+     "w": "kolam",
+     "s": 3.99,
+     "e": 4.63
+    }
+   ],
+   "id": "open"
+  },
+  {
+   "i": 1,
+   "text": "Tapi keesokan paginya, airnya sudah meresap habis ke dalam tanah, dan lubangnya kering lagi.",
+   "start": 5.07,
+   "end": 9.65,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 5.07,
+     "e": 5.29
+    },
+    {
+     "w": "keesokan",
+     "s": 5.29,
+     "e": 5.67
+    },
+    {
+     "w": "paginya",
+     "s": 5.67,
+     "e": 6.09
+    },
+    {
+     "w": "airnya",
+     "s": 6.09,
+     "e": 6.71
+    },
+    {
+     "w": "sudah",
+     "s": 6.71,
+     "e": 6.93
+    },
+    {
+     "w": "meresap",
+     "s": 6.93,
+     "e": 7.29
+    },
+    {
+     "w": "habis",
+     "s": 7.29,
+     "e": 7.63
+    },
+    {
+     "w": "ke",
+     "s": 7.63,
+     "e": 7.81
+    },
+    {
+     "w": "dalam",
+     "s": 7.81,
+     "e": 7.87
+    },
+    {
+     "w": "tanah",
+     "s": 7.87,
+     "e": 8.39
+    },
+    {
+     "w": "dan",
+     "s": 8.39,
+     "e": 8.79
+    },
+    {
+     "w": "lubangnya",
+     "s": 8.79,
+     "e": 9.17
+    },
+    {
+     "w": "kering",
+     "s": 9.17,
+     "e": 9.35
+    },
+    {
+     "w": "lagi",
+     "s": 9.35,
+     "e": 9.65
+    }
+   ],
+   "id": "leak"
+  },
+  {
+   "i": 2,
+   "text": "Jadi kamu memasang lembaran karet di atas lapisan pasir, supaya batu tidak menusuknya. Ini disebut liner.",
+   "start": 10.45,
+   "end": 16.29,
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 10.45,
+     "e": 10.65
+    },
+    {
+     "w": "kamu",
+     "s": 10.65,
+     "e": 10.87
+    },
+    {
+     "w": "memasang",
+     "s": 10.87,
+     "e": 11.25
+    },
+    {
+     "w": "lembaran",
+     "s": 11.25,
+     "e": 11.63
+    },
+    {
+     "w": "karet",
+     "s": 11.63,
+     "e": 11.93
+    },
+    {
+     "w": "di",
+     "s": 11.93,
+     "e": 12.09
+    },
+    {
+     "w": "atas",
+     "s": 12.09,
+     "e": 12.23
+    },
+    {
+     "w": "lapisan",
+     "s": 12.23,
+     "e": 12.51
+    },
+    {
+     "w": "pasir",
+     "s": 12.51,
+     "e": 13.19
+    },
+    {
+     "w": "supaya",
+     "s": 13.19,
+     "e": 13.43
+    },
+    {
+     "w": "batu",
+     "s": 13.43,
+     "e": 13.65
+    },
+    {
+     "w": "tidak",
+     "s": 13.65,
+     "e": 13.81
+    },
+    {
+     "w": "menusuknya",
+     "s": 13.81,
+     "e": 14.57
+    },
+    {
+     "w": "Ini",
+     "s": 14.83,
+     "e": 15.03
+    },
+    {
+     "w": "disebut",
+     "s": 15.03,
+     "e": 15.47
+    },
+    {
+     "w": "liner",
+     "s": 15.47,
+     "e": 16.29
+    }
+   ],
+   "id": "liner"
+  },
+  {
+   "i": 3,
+   "text": "Tapi seminggu terkena matahari, airnya berubah hijau karena alga memakan cahaya dan sisa daun yang membusuk di dasar.",
+   "start": 16.91,
+   "end": 23.01,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 16.91,
+     "e": 17.11
+    },
+    {
+     "w": "seminggu",
+     "s": 17.11,
+     "e": 17.43
+    },
+    {
+     "w": "terkena",
+     "s": 17.43,
+     "e": 17.77
+    },
+    {
+     "w": "matahari",
+     "s": 17.77,
+     "e": 18.59
+    },
+    {
+     "w": "airnya",
+     "s": 18.59,
+     "e": 18.77
+    },
+    {
+     "w": "berubah",
+     "s": 18.77,
+     "e": 19.03
+    },
+    {
+     "w": "hijau",
+     "s": 19.03,
+     "e": 19.53
+    },
+    {
+     "w": "karena",
+     "s": 19.53,
+     "e": 19.83
+    },
+    {
+     "w": "alga",
+     "s": 19.83,
+     "e": 20.03
+    },
+    {
+     "w": "memakan",
+     "s": 20.03,
+     "e": 20.41
+    },
+    {
+     "w": "cahaya",
+     "s": 20.41,
+     "e": 20.83
+    },
+    {
+     "w": "dan",
+     "s": 20.83,
+     "e": 21.05
+    },
+    {
+     "w": "sisa",
+     "s": 21.05,
+     "e": 21.37
+    },
+    {
+     "w": "daun",
+     "s": 21.37,
+     "e": 21.73
+    },
+    {
+     "w": "yang",
+     "s": 21.73,
+     "e": 21.91
+    },
+    {
+     "w": "membusuk",
+     "s": 21.91,
+     "e": 22.33
+    },
+    {
+     "w": "di",
+     "s": 22.33,
+     "e": 22.55
+    },
+    {
+     "w": "dasar",
+     "s": 22.55,
+     "e": 23.01
+    }
+   ],
+   "id": "green"
+  },
+  {
+   "i": 4,
+   "text": "Jadi kamu menanam teratai untuk meneduhkannya, dan tanaman air yang memakan nutrisi yang sama. Alga kelaparan, dan airnya kembali jernih.",
+   "start": 23.61,
+   "end": 31.15,
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 23.61,
+     "e": 23.83
+    },
+    {
+     "w": "kamu",
+     "s": 23.83,
+     "e": 23.99
+    },
+    {
+     "w": "menanam",
+     "s": 23.99,
+     "e": 24.37
+    },
+    {
+     "w": "teratai",
+     "s": 24.37,
+     "e": 24.79
+    },
+    {
+     "w": "untuk",
+     "s": 24.79,
+     "e": 24.97
+    },
+    {
+     "w": "meneduhkannya",
+     "s": 24.97,
+     "e": 25.61
+    },
+    {
+     "w": "dan",
+     "s": 25.61,
+     "e": 26.05
+    },
+    {
+     "w": "tanaman",
+     "s": 26.05,
+     "e": 26.41
+    },
+    {
+     "w": "air",
+     "s": 26.41,
+     "e": 26.67
+    },
+    {
+     "w": "yang",
+     "s": 26.67,
+     "e": 26.87
+    },
+    {
+     "w": "memakan",
+     "s": 26.87,
+     "e": 27.13
+    },
+    {
+     "w": "nutrisi",
+     "s": 27.13,
+     "e": 27.61
+    },
+    {
+     "w": "yang",
+     "s": 27.61,
+     "e": 27.75
+    },
+    {
+     "w": "sama",
+     "s": 27.75,
+     "e": 28.03
+    },
+    {
+     "w": "Alga",
+     "s": 28.61,
+     "e": 28.89
+    },
+    {
+     "w": "kelaparan",
+     "s": 28.89,
+     "e": 29.41
+    },
+    {
+     "w": "dan",
+     "s": 29.41,
+     "e": 29.89
+    },
+    {
+     "w": "airnya",
+     "s": 29.89,
+     "e": 30.31
+    },
+    {
+     "w": "kembali",
+     "s": 30.31,
+     "e": 30.69
+    },
+    {
+     "w": "jernih",
+     "s": 30.69,
+     "e": 31.15
+    }
+   ],
+   "id": "plants"
+  },
+  {
+   "i": 5,
+   "text": "Tapi air yang tenang menjadi sarang nyamuk berkembang biak.",
+   "start": 31.81,
+   "end": 34.51,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 31.81,
+     "e": 32.07
+    },
+    {
+     "w": "air",
+     "s": 32.07,
+     "e": 32.31
+    },
+    {
+     "w": "yang",
+     "s": 32.31,
+     "e": 32.47
+    },
+    {
+     "w": "tenang",
+     "s": 32.47,
+     "e": 32.77
+    },
+    {
+     "w": "menjadi",
+     "s": 32.77,
+     "e": 33.07
+    },
+    {
+     "w": "sarang",
+     "s": 33.07,
+     "e": 33.41
+    },
+    {
+     "w": "nyamuk",
+     "s": 33.41,
+     "e": 33.77
+    },
+    {
+     "w": "berkembang",
+     "s": 33.77,
+     "e": 34.15
+    },
+    {
+     "w": "biak",
+     "s": 34.15,
+     "e": 34.51
+    }
+   ],
+   "id": "mosq"
+  },
+  {
+   "i": 6,
+   "text": "Jadi kamu memasukkan ikan, dan mereka memakan jentik sebelum sempat terbang.",
+   "start": 35.01,
+   "end": 38.97,
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 35.01,
+     "e": 35.21
+    },
+    {
+     "w": "kamu",
+     "s": 35.21,
+     "e": 35.41
+    },
+    {
+     "w": "memasukkan",
+     "s": 35.41,
+     "e": 35.91
+    },
+    {
+     "w": "ikan",
+     "s": 35.91,
+     "e": 36.25
+    },
+    {
+     "w": "dan",
+     "s": 36.25,
+     "e": 36.65
+    },
+    {
+     "w": "mereka",
+     "s": 36.65,
+     "e": 36.91
+    },
+    {
+     "w": "memakan",
+     "s": 36.91,
+     "e": 37.21
+    },
+    {
+     "w": "jentik",
+     "s": 37.21,
+     "e": 37.59
+    },
+    {
+     "w": "sebelum",
+     "s": 37.59,
+     "e": 37.93
+    },
+    {
+     "w": "sempat",
+     "s": 37.93,
+     "e": 38.17
+    },
+    {
+     "w": "terbang",
+     "s": 38.17,
+     "e": 38.97
+    }
+   ],
+   "id": "fish"
+  },
+  {
+   "i": 7,
+   "text": "Tapi ikan-ikan itu menghabiskan oksigen di dalam air.",
+   "start": 39.39,
+   "end": 41.91,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 39.39,
+     "e": 39.63
+    },
+    {
+     "w": "ikan-ikan",
+     "s": 39.63,
+     "e": 40.01
+    },
+    {
+     "w": "itu",
+     "s": 40.01,
+     "e": 40.25
+    },
+    {
+     "w": "menghabiskan",
+     "s": 40.25,
+     "e": 40.67
+    },
+    {
+     "w": "oksigen",
+     "s": 40.67,
+     "e": 41.09
+    },
+    {
+     "w": "di",
+     "s": 41.09,
+     "e": 41.27
+    },
+    {
+     "w": "dalam",
+     "s": 41.27,
+     "e": 41.37
+    },
+    {
+     "w": "air",
+     "s": 41.37,
+     "e": 41.91
+    }
+   ],
+   "id": "air"
+  },
+  {
+   "i": 8,
+   "text": "Jadi kamu memasang pompa yang mengangkat air ke air terjun kecil, dan setiap percikan mencampur udara kembali masuk.",
+   "start": 42.33,
+   "end": 48.05,
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 42.33,
+     "e": 42.51
+    },
+    {
+     "w": "kamu",
+     "s": 42.51,
+     "e": 42.71
+    },
+    {
+     "w": "memasang",
+     "s": 42.71,
+     "e": 43.13
+    },
+    {
+     "w": "pompa",
+     "s": 43.13,
+     "e": 43.49
+    },
+    {
+     "w": "yang",
+     "s": 43.49,
+     "e": 43.63
+    },
+    {
+     "w": "mengangkat",
+     "s": 43.63,
+     "e": 44.03
+    },
+    {
+     "w": "air",
+     "s": 44.03,
+     "e": 44.29
+    },
+    {
+     "w": "ke",
+     "s": 44.29,
+     "e": 44.43
+    },
+    {
+     "w": "air",
+     "s": 44.43,
+     "e": 44.57
+    },
+    {
+     "w": "terjun",
+     "s": 44.57,
+     "e": 44.83
+    },
+    {
+     "w": "kecil",
+     "s": 44.83,
+     "e": 45.23
+    },
+    {
+     "w": "dan",
+     "s": 45.27,
+     "e": 45.75
+    },
+    {
+     "w": "setiap",
+     "s": 45.75,
+     "e": 46.07
+    },
+    {
+     "w": "percikan",
+     "s": 46.07,
+     "e": 46.59
+    },
+    {
+     "w": "mencampur",
+     "s": 46.59,
+     "e": 47.13
+    },
+    {
+     "w": "udara",
+     "s": 47.13,
+     "e": 47.45
+    },
+    {
+     "w": "kembali",
+     "s": 47.45,
+     "e": 47.75
+    },
+    {
+     "w": "masuk",
+     "s": 47.75,
+     "e": 48.05
+    }
+   ],
+   "id": "falls"
+  },
+  {
+   "i": 9,
+   "text": "Tapi ikan buang kotoran, dan limbahnya berubah menjadi amonia yang meracuni mereka.",
+   "start": 48.81,
+   "end": 53.25,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 48.81,
+     "e": 49.07
+    },
+    {
+     "w": "ikan",
+     "s": 49.07,
+     "e": 49.31
+    },
+    {
+     "w": "buang",
+     "s": 49.31,
+     "e": 49.53
+    },
+    {
+     "w": "kotoran",
+     "s": 49.53,
+     "e": 50.09
+    },
+    {
+     "w": "dan",
+     "s": 50.09,
+     "e": 50.53
+    },
+    {
+     "w": "limbahnya",
+     "s": 50.53,
+     "e": 50.93
+    },
+    {
+     "w": "berubah",
+     "s": 50.93,
+     "e": 51.23
+    },
+    {
+     "w": "menjadi",
+     "s": 51.23,
+     "e": 51.51
+    },
+    {
+     "w": "amonia",
+     "s": 51.51,
+     "e": 51.91
+    },
+    {
+     "w": "yang",
+     "s": 51.91,
+     "e": 52.19
+    },
+    {
+     "w": "meracuni",
+     "s": 52.19,
+     "e": 52.63
+    },
+    {
+     "w": "mereka",
+     "s": 52.63,
+     "e": 53.25
+    }
+   ],
+   "id": "poop"
+  },
+  {
+   "i": 10,
+   "text": "Jadi pompa mendorong air melewati kotak berisi spons, tempat bakteri mengubah amonia menjadi nutrisi tanaman. Ini disebut biofilter.",
+   "start": 54.01,
+   "end": 61.53,
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 54.01,
+     "e": 54.27
+    },
+    {
+     "w": "pompa",
+     "s": 54.27,
+     "e": 54.71
+    },
+    {
+     "w": "mendorong",
+     "s": 54.71,
+     "e": 55.03
+    },
+    {
+     "w": "air",
+     "s": 55.03,
+     "e": 55.27
+    },
+    {
+     "w": "melewati",
+     "s": 55.27,
+     "e": 55.65
+    },
+    {
+     "w": "kotak",
+     "s": 55.65,
+     "e": 55.91
+    },
+    {
+     "w": "berisi",
+     "s": 55.91,
+     "e": 56.23
+    },
+    {
+     "w": "spons",
+     "s": 56.23,
+     "e": 56.81
+    },
+    {
+     "w": "tempat",
+     "s": 56.81,
+     "e": 57.17
+    },
+    {
+     "w": "bakteri",
+     "s": 57.17,
+     "e": 57.59
+    },
+    {
+     "w": "mengubah",
+     "s": 57.59,
+     "e": 57.97
+    },
+    {
+     "w": "amonia",
+     "s": 57.97,
+     "e": 58.33
+    },
+    {
+     "w": "menjadi",
+     "s": 58.33,
+     "e": 58.79
+    },
+    {
+     "w": "nutrisi",
+     "s": 58.79,
+     "e": 59.27
+    },
+    {
+     "w": "tanaman",
+     "s": 59.27,
+     "e": 59.77
+    },
+    {
+     "w": "Ini",
+     "s": 60.15,
+     "e": 60.33
+    },
+    {
+     "w": "disebut",
+     "s": 60.33,
+     "e": 60.75
+    },
+    {
+     "w": "biofilter",
+     "s": 60.75,
+     "e": 61.53
+    }
+   ],
+   "id": "filter"
+  },
+  {
+   "i": 11,
+   "text": "Tapi saat musim dingin tiba, permukaan kolam membeku.",
+   "start": 62.43,
+   "end": 65.13,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 62.43,
+     "e": 62.65
+    },
+    {
+     "w": "saat",
+     "s": 62.65,
+     "e": 62.83
+    },
+    {
+     "w": "musim",
+     "s": 62.83,
+     "e": 63.05
+    },
+    {
+     "w": "dingin",
+     "s": 63.05,
+     "e": 63.35
+    },
+    {
+     "w": "tiba",
+     "s": 63.35,
+     "e": 64.09
+    },
+    {
+     "w": "permukaan",
+     "s": 64.09,
+     "e": 64.37
+    },
+    {
+     "w": "kolam",
+     "s": 64.37,
+     "e": 64.57
+    },
+    {
+     "w": "membeku",
+     "s": 64.57,
+     "e": 65.13
+    }
+   ],
+   "id": "winter"
+  },
+  {
+   "i": 12,
+   "text": "Dan ikan tetap selamat, karena air paling berat pada suhu empat derajat. Air terdingin mengapung dan membeku, sementara bagian dasar tetap empat derajat sepanjang musim.",
+   "start": 66.05,
+   "end": 74.99,
+   "words": [
+    {
+     "w": "Dan",
+     "s": 66.05,
+     "e": 66.21
+    },
+    {
+     "w": "ikan",
+     "s": 66.21,
+     "e": 66.35
+    },
+    {
+     "w": "tetap",
+     "s": 66.35,
+     "e": 66.59
+    },
+    {
+     "w": "selamat",
+     "s": 66.59,
+     "e": 67.03
+    },
+    {
+     "w": "karena",
+     "s": 67.03,
+     "e": 67.37
+    },
+    {
+     "w": "air",
+     "s": 67.37,
+     "e": 67.61
+    },
+    {
+     "w": "paling",
+     "s": 67.61,
+     "e": 67.85
+    },
+    {
+     "w": "berat",
+     "s": 67.85,
+     "e": 68.11
+    },
+    {
+     "w": "pada",
+     "s": 68.11,
+     "e": 68.31
+    },
+    {
+     "w": "suhu",
+     "s": 68.31,
+     "e": 68.63
+    },
+    {
+     "w": "empat",
+     "s": 68.63,
+     "e": 68.93
+    },
+    {
+     "w": "derajat",
+     "s": 68.93,
+     "e": 69.43
+    },
+    {
+     "w": "Air",
+     "s": 69.93,
+     "e": 70.13
+    },
+    {
+     "w": "terdingin",
+     "s": 70.13,
+     "e": 70.53
+    },
+    {
+     "w": "mengapung",
+     "s": 70.53,
+     "e": 70.99
+    },
+    {
+     "w": "dan",
+     "s": 70.99,
+     "e": 71.15
+    },
+    {
+     "w": "membeku",
+     "s": 71.15,
+     "e": 71.91
+    },
+    {
+     "w": "sementara",
+     "s": 71.91,
+     "e": 72.17
+    },
+    {
+     "w": "bagian",
+     "s": 72.17,
+     "e": 72.47
+    },
+    {
+     "w": "dasar",
+     "s": 72.47,
+     "e": 72.81
+    },
+    {
+     "w": "tetap",
+     "s": 72.81,
+     "e": 73.09
+    },
+    {
+     "w": "empat",
+     "s": 73.09,
+     "e": 73.35
+    },
+    {
+     "w": "derajat",
+     "s": 73.35,
+     "e": 73.73
+    },
+    {
+     "w": "sepanjang",
+     "s": 73.73,
+     "e": 74.23
+    },
+    {
+     "w": "musim",
+     "s": 74.23,
+     "e": 74.99
+    }
+   ],
+   "id": "four"
+  },
+  {
+   "i": 13,
+   "text": "Itulah sebabnya setiap kolam butuh bagian yang dalam.",
+   "start": 75.37,
+   "end": 78.07,
+   "words": [
+    {
+     "w": "Itulah",
+     "s": 75.37,
+     "e": 75.63
+    },
+    {
+     "w": "sebabnya",
+     "s": 75.63,
+     "e": 76.07
+    },
+    {
+     "w": "setiap",
+     "s": 76.07,
+     "e": 76.39
+    },
+    {
+     "w": "kolam",
+     "s": 76.39,
+     "e": 76.67
+    },
+    {
+     "w": "butuh",
+     "s": 76.67,
+     "e": 77.07
+    },
+    {
+     "w": "bagian",
+     "s": 77.07,
+     "e": 77.41
+    },
+    {
+     "w": "yang",
+     "s": 77.41,
+     "e": 77.51
+    },
+    {
+     "w": "dalam",
+     "s": 77.51,
+     "e": 78.07
+    }
+   ],
+   "id": "deep"
+  },
+  {
+   "i": 14,
+   "text": "Tapi daun busuk menghasilkan gas yang terjebak di bawah es. Jadi pemanas apung kecil menjaga satu lubang tetap terbuka. Ini disebut pemanas anti-beku.",
+   "start": 78.59,
+   "end": 87.25,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 78.59,
+     "e": 78.79
+    },
+    {
+     "w": "daun",
+     "s": 78.79,
+     "e": 79.05
+    },
+    {
+     "w": "busuk",
+     "s": 79.05,
+     "e": 79.33
+    },
+    {
+     "w": "menghasilkan",
+     "s": 79.33,
+     "e": 79.75
+    },
+    {
+     "w": "gas",
+     "s": 79.75,
+     "e": 80.01
+    },
+    {
+     "w": "yang",
+     "s": 80.01,
+     "e": 80.21
+    },
+    {
+     "w": "terjebak",
+     "s": 80.21,
+     "e": 80.67
+    },
+    {
+     "w": "di",
+     "s": 80.67,
+     "e": 80.83
+    },
+    {
+     "w": "bawah",
+     "s": 80.83,
+     "e": 81.07
+    },
+    {
+     "w": "es",
+     "s": 81.07,
+     "e": 81.51
+    },
+    {
+     "w": "Jadi",
+     "s": 81.87,
+     "e": 82.11
+    },
+    {
+     "w": "pemanas",
+     "s": 82.11,
+     "e": 82.41
+    },
+    {
+     "w": "apung",
+     "s": 82.41,
+     "e": 82.65
+    },
+    {
+     "w": "kecil",
+     "s": 82.65,
+     "e": 82.99
+    },
+    {
+     "w": "menjaga",
+     "s": 82.99,
+     "e": 83.45
+    },
+    {
+     "w": "satu",
+     "s": 83.45,
+     "e": 83.73
+    },
+    {
+     "w": "lubang",
+     "s": 83.73,
+     "e": 84.07
+    },
+    {
+     "w": "tetap",
+     "s": 84.07,
+     "e": 84.33
+    },
+    {
+     "w": "terbuka",
+     "s": 84.33,
+     "e": 84.97
+    },
+    {
+     "w": "Ini",
+     "s": 85.17,
+     "e": 85.37
+    },
+    {
+     "w": "disebut",
+     "s": 85.37,
+     "e": 85.77
+    },
+    {
+     "w": "pemanas",
+     "s": 85.77,
+     "e": 86.29
+    },
+    {
+     "w": "anti-beku",
+     "s": 86.29,
+     "e": 87.25
+    }
+   ],
+   "id": "gas"
+  },
+  {
+   "i": 15,
+   "text": "Tambahkan batu di sekeliling tepinya. Selamat, kamu sudah membangun sebuah kolam.",
+   "start": 87.89,
+   "end": 92.51,
+   "words": [
+    {
+     "w": "Tambahkan",
+     "s": 87.89,
+     "e": 88.33
+    },
+    {
+     "w": "batu",
+     "s": 88.33,
+     "e": 88.53
+    },
+    {
+     "w": "di",
+     "s": 88.53,
+     "e": 88.69
+    },
+    {
+     "w": "sekeliling",
+     "s": 88.69,
+     "e": 88.91
+    },
+    {
+     "w": "tepinya",
+     "s": 88.91,
+     "e": 89.51
+    },
+    {
+     "w": "Selamat",
+     "s": 89.93,
+     "e": 90.69
+    },
+    {
+     "w": "kamu",
+     "s": 90.69,
+     "e": 90.93
+    },
+    {
+     "w": "sudah",
+     "s": 90.93,
+     "e": 91.09
+    },
+    {
+     "w": "membangun",
+     "s": 91.11,
+     "e": 91.55
+    },
+    {
+     "w": "sebuah",
+     "s": 91.55,
+     "e": 91.91
+    },
+    {
+     "w": "kolam",
+     "s": 91.91,
+     "e": 92.51
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "i": 16,
+   "text": "Next, kita bikin apa lagi?",
+   "start": 93.01,
+   "end": 94.37,
+   "words": [
+    {
+     "w": "Next",
+     "s": 93.01,
+     "e": 93.57
+    },
+    {
+     "w": "kita",
+     "s": 93.57,
+     "e": 93.77
+    },
+    {
+     "w": "bikin",
+     "s": 93.77,
+     "e": 93.91
+    },
+    {
+     "w": "apa",
+     "s": 93.91,
+     "e": 94.05
+    },
+    {
+     "w": "lagi",
+     "s": 94.05,
+     "e": 94.37
+    }
+   ],
+   "id": "cta"
+  }
+ ]
+}
